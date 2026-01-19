@@ -9,7 +9,7 @@ A modern, interactive web application to explore countries around the world with
 
 ## 🚀 Live Demo
 
-[View Live Demo](#) <!-- Add your deployment link here -->
+https://country-explorer-web.netlify.app/
 
 ## 📸 Screenshots
 
